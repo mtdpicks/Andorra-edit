@@ -217,7 +217,8 @@ def build(specfile, iso, human, pos, after, label, preview_only=False, prev=None
             t = open(f, encoding='utf-8').read(); o = t
             t = tiles(t, 'static')
             if after and label:
-                t = re.sub(rf'(<a href="/{re.escape(after)}">[^<]*</a>)', rf'\1<a href="/{slug}">{label}</a>', t)
+                mi = t.find('<main') if '<main' in t else len(t)
+                t = re.sub(rf'(<a href="/{re.escape(after)}">[^<]*</a>)', rf'\1<a href="/{slug}">{label}</a>', t[:mi]) + t[mi:]
             if t != o:
                 n_t += 1
                 open(f, 'w', encoding='utf-8').write(t)
@@ -243,7 +244,8 @@ def build(specfile, iso, human, pos, after, label, preview_only=False, prev=None
             p = p[:kb] + journal(p[kb:eb], 'preview') + p[eb:]
             p = tiles(p, 'preview')
             if after and label:
-                p = re.sub(rf'(<a href="#/{re.escape(after)}">[^<]*</a>)', rf'\1<a href="#/{slug}">{label}</a>', p)
+                pk = p.find('<div class="page"')
+                p = re.sub(rf'(<a href="#/{re.escape(after)}">[^<]*</a>)', rf'\1<a href="#/{slug}">{label}</a>', p[:pk]) + p[pk:]
             # home list in preview, if present
             key = f'<ul class="posts" style="padding:0"><li style="list-style:none" data-cat="'
             for mm in re.finditer(re.escape(key), p):
