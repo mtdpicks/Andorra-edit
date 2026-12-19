@@ -1,0 +1,30 @@
+
+section.hz{margin:calc(125px + clamp(14px,2.2vw,36px)) auto 0;width:calc(100% - 2*clamp(16px,5.5vw,140px));max-width:1760px;height:auto;min-height:0;max-height:none;padding:0!important;overflow:visible;background:transparent;display:block;position:relative}
+section.hz::after{display:none}
+section.hz .hz-frame{position:relative;height:min(calc(100svh - 190px),60vw);min-height:460px;overflow:hidden;background:#111111;color:#FFFFFF}
+section.hz .hz-frame picture{position:absolute;inset:0;width:100%;height:100%;border:0;aspect-ratio:auto;margin:0}
+section.hz .hz-frame::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.62) 100%)}
+section.hz .hz-txt{position:absolute;z-index:2;left:0;right:0;bottom:clamp(6.6rem,13vh,8.6rem);margin:0;padding:0 1.25rem;text-align:center}
+section.hz .hz-title{font-size:clamp(2.4rem,4.4vw,4.8rem)!important;line-height:1.02!important}
+section.hz .hz-title span{display:inline}
+section.hz .hz-title span+span::before{content:" "}
+section.hz .hz-tag{margin:.7rem auto 0!important}
+.hz-bar{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:clamp(1.4rem,4vh,2.6rem);width:min(100% - 3rem,1080px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:.9rem}
+.hz-bar-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#FFFFFF}
+.hz-bar a{display:flex;align-items:center;gap:.7rem;min-height:56px;padding:.8rem 1.1rem;background:#FFFFFF;color:#111111;text-decoration:none;font:500 1rem/1.2 var(--sans)}
+.hz-bar-f a+a{border-left:1px solid #D6D6D6}
+.hz-bar .hz-ic{flex:none;width:42px;height:40px;object-fit:cover;margin:-4px 0}
+.hz-bar a:hover,.hz-bar a:focus-visible{background:#F1F1F1}
+.hz-bar .hz-go{justify-content:center;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem}
+@media (max-width:760px){
+ section.hz{margin-top:calc(71px + env(safe-area-inset-top,0px) + 8px);width:calc(100% - 32px)}
+ section.hz .hz-frame{height:auto;aspect-ratio:4/5;min-height:0}
+ section.hz .hz-txt{bottom:1.4rem;padding:0 1rem}
+ section.hz .hz-title{font-size:clamp(2rem,9vw,2.8rem)!important}
+ section.hz .hz-title span{display:block}
+ section.hz .hz-title span+span::before{content:none}
+ .hz-bar{position:static;transform:none;width:100%;margin-top:12px;grid-template-columns:1fr;gap:10px}
+ .hz-bar-f{grid-template-columns:1fr;border:1px solid #D6D6D6}
+ .hz-bar-f a+a{border-left:0;border-top:1px solid #D6D6D6}
+ .hz-bar .hz-go{border:1px solid #111111}
+}
