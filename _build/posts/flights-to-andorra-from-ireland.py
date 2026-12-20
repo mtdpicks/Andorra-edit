@@ -1,7 +1,7 @@
 Z = dict(
     slug='flights-to-andorra-from-ireland',
-    img=('the-andorra-edit-barcelona-airport-wingtip-terminal', [800, 1400, 2000, 2576], 2576, 1717,
-         'An aircraft wingtip outside the glass terminal at Barcelona airport'),
+    img=('the-andorra-edit-skiers-piste-chairlift-snowy-pines', [800, 1400, 2127], 2127, 1409,
+         'Skiers on a wide groomed piste beside a chairlift, below a snowy pine forest and a white mountain'),
     seo='Flights to Andorra from Ireland 2026&#8211;27: Dublin, Cork, Shannon &amp; Belfast',
     title='Flights to Andorra from Ireland: Dublin, Cork, Shannon, Knock and Belfast',
     short='Flights from Ireland',
