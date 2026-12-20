@@ -31,11 +31,11 @@ BODY = '''<p class="lede">You can&#8217;t fly from Ireland straight to Andorra, 
 <p>Ryanair is the only airline flying from Cork to Barcelona, a few times a week: it has 12 flights on the route in December 2026, one a day on the days it flies (<a href="https://www.ryanair.com/ie/en/flights/flights-from-cork-to-barcelona" target="_blank" rel="noopener">Ryanair</a>). The flight takes about two hours and 25 minutes. There&#8217;s no flight from Cork to Toulouse, so if Ryanair&#8217;s days don&#8217;t suit, Dublin is the next best option.</p>
 
 <h2>Shannon and Knock</h2>
-<p>Neither airport has a direct flight to Barcelona El Prat. From Shannon, Ryanair flies to Reus in summer, and it has added more flights on that route (<a href="https://www.rte.ie/news/business/2025/1111/1543336-4-new-ryanair-routes-from-shannon-for-summer/" target="_blank" rel="noopener">RT&#201;</a>). Better still for Andorra, Ryanair is starting a Shannon to Toulouse route in summer 2027, with two flights a week (<a href="https://www.connexionfrance.com/transport/new-ryanair-routes-from-toulouse-to-uk-and-ireland/829884" target="_blank" rel="noopener">Connexion</a>). That makes Shannon a good choice for walking and cycling holidays, and for the drive up through the Pyrenees.</p>
+<p>Neither airport has a direct flight to Barcelona El Prat. From Shannon, Ryanair flies to Reus in summer, and it has added more flights on that route (<a href="https://www.rte.ie/news/business/2025/1111/1543336-4-new-ryanair-routes-from-shannon-for-summer" target="_blank" rel="noopener">RT&#201;</a>). Better still for Andorra, Ryanair is starting a Shannon to Toulouse route in summer 2027, with two flights a week (<a href="https://www.connexionfrance.com/transport/new-ryanair-routes-from-toulouse-to-uk-and-ireland/829884" target="_blank" rel="noopener">Connexion</a>). That makes Shannon a good choice for walking and cycling holidays, and for the drive up through the Pyrenees.</p>
 <p>Ryanair flew from Knock to Barcelona in summer 2025, but the route isn&#8217;t running at the moment. For skiing, most people from the west fly from Dublin, Shannon or Cork.</p>
 
 <h2>Belfast</h2>
-<p>easyJet flies from Belfast International to Barcelona four or five times a week, with morning departures, and the flight takes about two hours and 40 minutes. In summer, Jet2 also flies from Belfast International to Reus. If easyJet&#8217;s days don&#8217;t suit, Dublin is about an hour and a half away by road and has far more flights.</p>
+<p>easyJet flies from Belfast International to Barcelona four or five times a week, with morning departures, and the flight takes about two hours and 40 minutes. In summer, Jet2 also flies from Belfast International to Reus. If easyJet&#8217;s days don&#8217;t suit, Dublin airport is under two hours away by road and has far more flights.</p>
 
 <h2>Ski packages from Ireland</h2>
 <p>Topflight, Ireland&#8217;s ski specialist, sells Andorra holidays with charter flights from Dublin to Barcelona on Sundays, a shared transfer and seven nights&#8217; half board. It&#8217;s the simplest way to do a ski week if you don&#8217;t want to book the pieces yourself. For prices, the best resorts for Irish skiers and how the Irish school holidays fit the season, see <a href="{L:ski-holidays-andorra-from-ireland}">ski holidays to Andorra from Ireland</a>.</p>
@@ -45,12 +45,12 @@ BODY = '''<p class="lede">You can&#8217;t fly from Ireland straight to Andorra, 
 <p>From Toulouse, Andbus runs coaches from the airport and from Matabiau station, also in about three to three and a half hours, and it stops in villages across Andorra, from Pas de la Casa and Soldeu to Arinsal. See <a href="{L:toulouse-to-andorra}">Toulouse to Andorra</a>. A private transfer or a hire car is quicker; see <a href="{L:airport-transfers-andorra}">airport transfers</a>.</p>
 
 <h2>Bringing your skis</h2>
-<p>All three main airlines charge for skis, per item and each way, and it&#8217;s cheaper to add them when you book.</p>
+<p>Ryanair and Aer Lingus both charge for skis, per item and each way, and it&#8217;s cheaper to add them when you book.</p>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Airline</th><th>When you book</th><th>Later or at the airport</th></tr></thead><tbody>
 <tr><td>Ryanair</td><td>&#8364;45</td><td>&#8364;50</td></tr>
 <tr><td>Aer Lingus</td><td>&#8364;40</td><td>&#8364;50</td></tr>
 </tbody></table></div>
-<p>Ryanair allows up to 20&nbsp;kg per item and counts a boot bag as a separate item (<a href="https://www.ryanair.com/ie/en/useful-info/help-centre/fees" target="_blank" rel="noopener">Ryanair</a>). Aer Lingus allows one piece of sports equipment per passenger, up to 23&nbsp;kg (<a href="https://www.aerlingus.com/prepare/bags/sports-equipment/" target="_blank" rel="noopener">Aer Lingus</a>). For easyJet&#8217;s fees, see <a href="{L:flights-to-andorra-from-uk}">flights to Andorra from the UK</a>, or travel light with <a href="{L:ski-hire-andorra}">ski hire in Andorra</a>.</p>
+<p>Ryanair allows up to 20&nbsp;kg per item (<a href="https://www.ryanair.com/content/ryanair/ie/en/useful-info/help-centre/fees.tab-content.html" target="_blank" rel="noopener">Ryanair</a>). Aer Lingus allows one piece of sports equipment per passenger, up to 23&nbsp;kg (<a href="https://www.aerlingus.com/localized/en/modals/baggage-information.html" target="_blank" rel="noopener">Aer Lingus</a>). For easyJet&#8217;s fees, see <a href="{L:flights-to-andorra-from-uk}">flights to Andorra from the UK</a>, or travel light with <a href="{L:ski-hire-andorra}">ski hire in Andorra</a>.</p>
 
 <h2>Good to know</h2>
 <ul class="ticks">
