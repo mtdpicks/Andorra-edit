@@ -48,6 +48,7 @@ BODY = '''<p class="lede">When the lifts close at five, most of Andorra heads fo
 <h2>More to do after dark</h2>
 <p>Night skiing is only one way to stretch the day. These are the best of the rest:</p>
 <ul class="ticks">
+<li><b>The night park.</b> Freestylers can ride the Sunset Park by Henrik Harlaut at Peretol, between Soldeu and Grau Roig, which opens from Tuesday to Sunday, 3pm to 9pm. See <a href="{L:snowboarding-andorra}">snowboarding and snowparks</a>.</li>
 <li><b>Torchlit descents.</b> Watch the instructors ski down with flares, at Soldeu on New Year&#8217;s Eve and Pas de la Casa on 5 January. See <a href="{L:new-year-three-kings-andorra}">New Year and the Three Kings</a>.</li>
 <li><b>Snowmobiles.</b> Sunset and night rides, some with dinner. See <a href="{L:snowmobiling-andorra}">snowmobiling</a>.</li>
 <li><b>Huskies.</b> See <a href="{L:dog-sledding-andorra}">dog sledding</a>.</li>
