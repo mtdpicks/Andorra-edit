@@ -1,0 +1,4 @@
+
+section.hz{margin:calc(var(--mh,212px) + clamp(10px,1.6vw,28px)) auto 0;width:calc(100% - 2*clamp(16px,11.5vw,300px));max-width:1560px;height:auto;aspect-ratio:1.84/1;max-height:calc(100svh - 170px);min-height:420px}
+section.hz .hz-title{font-size:clamp(2.8rem,5vw,6rem)}
+@media (max-width:760px){section.hz{margin-top:calc(71px + env(safe-area-inset-top,0px) + 8px);width:calc(100% - 32px);height:auto;min-height:0}}
